@@ -21,24 +21,24 @@ Aguarde a finalização
 [foto]
 
 Rode os comandos
- sudo su
+- sudo su
 e depois dê update no sistema
- apt update
+- apt update
 
 instale alguns pacotes que serão uteis mais tarde
- apt install nano inetutils-ping net-tools
+- apt install nano inetutils-ping net-tools
 caso não tenha instalado o open-ssh rode o comando adicionando openssh-server ao final
 
 Agora por motivos de segurança, altere a porta padrão do ssh
- nano /etc/ssh/sshd_config
+- nano /etc/ssh/sshd_config
 descomente #Port 22 apagando o #
 vou colocar Port 222 depois salve com ctrl o
 Não esqueça de reiniciar o serviço
- /etc/init.d/ssh restart
+- /etc/init.d/ssh restart
 
 Acesse de forma remota utilizando o putty no Windows
 Caso esteja usando Linux rode o comando 
- ssh nomedousuario@ip -p PORTA
+- ssh nomedousuario@ip -p PORTA
 
 
 
