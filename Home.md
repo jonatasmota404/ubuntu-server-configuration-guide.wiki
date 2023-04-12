@@ -104,6 +104,32 @@ OBS: depois de cada comando para habilitar ou desabilitar rode systemctl reload 
 ![image](https://user-images.githubusercontent.com/37309421/229913475-3a6d4e7e-03dc-4951-925e-3e788999eb33.png)
 
 
+Você pode intalar o PHP e o MySql:
+
+use o comando:
+- sudo apt-get install php
+
+![image](https://user-images.githubusercontent.com/37309421/231581654-a821c1d6-2b7d-4dde-9c08-cc7a779a9094.png)
+
+Reinicie o serviço apache2:
+- /etc/init.d/apache2 restart
+
+Teste criando uma página com phpinfo.
+você pode criar um arquivo verifica.php
+- nano /var/www/seunome.com/public_html/verifica.php
+<?php
+phpinfo();
+
+instalando o mysql:
+![image](https://user-images.githubusercontent.com/37309421/231592394-b1c5e2c7-ec9f-45c0-9c0a-86e33f5e1f5a.png)
+
+use o comando mysql_secure_installation para verificar a
+segurança da instalação (opcional).
+
+baixe o phpmyadmin para gerenciar o banco de dados que foi instalado.
+- # sudo apt install phpmyadmin
+![image](https://user-images.githubusercontent.com/37309421/231597884-864fbc96-94b1-4534-952e-f2f15a8dc22c.png)
+
 
 
 
