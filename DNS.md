@@ -84,5 +84,9 @@ o arquivo deve ficar assim.
 Reinicie o serviço:
 sudo /etc/init.d/named restart
 
+Verifique o status:
+![image](https://user-images.githubusercontent.com/37309421/232324059-f8400120-13ea-4344-ae39-436c6784d1a1.png)
+
+
 
 
