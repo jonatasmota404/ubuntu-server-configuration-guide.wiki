@@ -3,7 +3,11 @@ Para instalar o DNS basta instalar o bind9:
 Depois de instalado modificar o arquivo /etc/bind/named.conf.local
 - nano /etc/bind/named.conf.local 
 você vai encontrar algo parecido com isso:
-![image](https://user-images.githubusercontent.com/37309421/232323733-2a50ae0d-b29d-44e4-bbdb-8ea72ac7a37f.png)
+
+
+
+
+
 deixe com essas configurações:
 zone "seunome.com" {
 type master;
@@ -14,7 +18,8 @@ zone "0.168.192.in-addr.arpa" {
 type master;
 file "/etc/bind/db.0.168.192.in-addr.arpa";
 };
-![image](https://user-images.githubusercontent.com/37309421/231898316-df6b7520-68e0-4d16-a161-e15312be13ba.png)
+![image](https://user-images.githubusercontent.com/37309421/232323830-f86c7ca5-7849-4aa0-bac6-bb4ee51e68e9.png)
+
 
 Agora modifique esse arquivo /etc/bind/named.conf.options:
 - sudo nano /etc/bind/named.conf.options
