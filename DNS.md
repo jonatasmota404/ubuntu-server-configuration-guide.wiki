@@ -3,7 +3,7 @@ Para instalar o DNS basta instalar o bind9:
 Depois de instalado modificar o arquivo /etc/bind/named.conf.local
 - nano /etc/bind/named.conf.local 
 você vai encontrar algo parecido com isso:
-![image](https://user-images.githubusercontent.com/37309421/231898021-d0e78c1a-203d-4e2c-9acc-16f14d8834dc.png)
+![image](https://user-images.githubusercontent.com/37309421/232323733-2a50ae0d-b29d-44e4-bbdb-8ea72ac7a37f.png)
 deixe com essas configurações:
 zone "seunome.com" {
 type master;
