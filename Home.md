@@ -41,7 +41,10 @@ Rode o comando `sudo su` digite sua senha então utilize o comando `apt update &
 ![image](https://user-images.githubusercontent.com/37309421/234694351-61b23d77-13ad-4a02-a151-c4090d5b9d81.png)
 
 instale alguns pacotes que serão uteis mais tarde
-`apt install nano inetutils-ping net-tools`
+`apt install nano inetutils-ping net-tools`\
+- **inetutils-ping**: Ferramenta para teste de conectividade.
+- **net-tools**: Conjunto de ferramentas que permitem vizualisação de informações da rede.
+
 caso não tenha instalado o open-ssh rode o comando adicionando openssh-server ao final.
 
 Agora por motivos de segurança, altere a porta padrão do ssh
