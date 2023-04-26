@@ -1,4 +1,4 @@
-#Bem vindo ao guia de configuração do Ubuntu server!
+# Bem vindo ao guia de configuração do Ubuntu server!
 
 Este guia foi proposto pelo doscente [Paulo Henrique Sousa Barbosa](https://github.com/agenteph)](https://github.com/agenteph) como projeto da disciplina de Redes de computadores 2 do curso de ciência da computação do [IFMA](https://imperatriz.ifma.edu.br/) campus Imperatriz-MA.
 O primeiro passo é a instalação da ISO do [Ubuntu Server](https://ubuntu.com/download/server).
@@ -8,23 +8,23 @@ Após a instalação do VirtualBox, configure uma máquina virtual com a ISO bai
 
 **OBS: Ao final de cada modificação/instalação de serviço reinicie o serviço**
 
-##Comece escolhendo o idioma.
+## Comece escolhendo o idioma.
 ![Captura de tela de 2023-03-26 13-28-47](https://user-images.githubusercontent.com/37309421/234690712-f2dd4d7c-2383-4c30-a101-f1cf8fc6d033.png)
 Este guia utilizará o português.
 
-##Escolha a versão minificada.
+## Escolha a versão minificada.
 ![Captura de tela de 2023-03-26 13-34-11](https://user-images.githubusercontent.com/37309421/234691756-339b3b10-d0de-4bd4-8102-d5f307c84596.png)
 Será utilizado a versão minificada neste guia, pois instalaremos a maior parte dos serviços manualmente para fins didáticos.
 
-##Escreva as definições de perfil
+## Escreva as definições de perfil
 ![Captura de tela de 2023-03-26 13-39-52](https://user-images.githubusercontent.com/37309421/234692198-c14b59b5-d256-4489-9993-bdc812a357cb.png)
 Essa parte é com você.
 
-##Instale o SSH
+## Instale o SSH
 ![Captura de tela de 2023-03-26 13-40-27](https://user-images.githubusercontent.com/37309421/234692706-c1092c59-9d69-43a9-84a4-975d52607a14.png)
 Utilizaremos bastante o SSH, então é preferível instalá-lo agora.
 
-##Aguarde a finalização
+## Aguarde a finalização
 ![Captura de tela de 2023-03-26 13-41-25](https://user-images.githubusercontent.com/37309421/234692951-55abd207-101c-4a87-8921-8e4dda86a437.png)
 
 Após finalizado, faça o login.
