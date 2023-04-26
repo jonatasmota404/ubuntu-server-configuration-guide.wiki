@@ -1,6 +1,6 @@
 # Bem vindo ao guia de configuração do Ubuntu server!
 
-Este guia foi proposto pelo doscente [Paulo Henrique Sousa Barbosa](https://github.com/agenteph)](https://github.com/agenteph) como projeto da disciplina de Redes de computadores 2 do curso de ciência da computação do [IFMA](https://imperatriz.ifma.edu.br/) campus Imperatriz-MA.
+Este guia foi proposto pelo doscente [Paulo Henrique Sousa Barbosa](https://github.com/agenteph) como projeto da disciplina de Redes de computadores 2 do curso de ciência da computação do [IFMA](https://imperatriz.ifma.edu.br/) campus Imperatriz-MA.
 O primeiro passo é a instalação da ISO do [Ubuntu Server](https://ubuntu.com/download/server).
 
 Este guia será feito utilizando uma máquina virtual no [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
