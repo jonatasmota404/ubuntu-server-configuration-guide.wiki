@@ -6,7 +6,7 @@ O primeiro passo é a instalação da ISO do [Ubuntu Server](https://ubuntu.com/
 Este guia será feito utilizando uma máquina virtual no [VirtualBox](https://www.virtualbox.org/wiki/Downloads).
 Após a instalação do VirtualBox, configure uma máquina virtual com a ISO baixada anteriormente e vamos começar a instalação.
 
-**OBS: Ao final de cada modificação/instalação de serviço reinicie o serviço**
+> ⚠️  **OBS: Ao final de cada modificação/instalação de serviço reinicie o serviço**
 
 ## Comece escolhendo o idioma.
 ![Captura de tela de 2023-03-26 13-28-47](https://user-images.githubusercontent.com/37309421/234690712-f2dd4d7c-2383-4c30-a101-f1cf8fc6d033.png)
