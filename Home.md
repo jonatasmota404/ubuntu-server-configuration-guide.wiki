@@ -56,14 +56,14 @@ vou colocar Port 222 depois salve com ctrl o
 Não esqueça de reiniciar o serviço com o comando.
 `/etc/init.d/ssh restart`
 
-###Caso esteja usando Linux rode o comando 
+Caso esteja usando Linux rode o comando 
 `ssh nomedousuario@ip -p PORTA`
 -ip é o ip da sua máquina, você obtém isso utilizando o comando `ifconfig`.
 -PORTA é a porta que você configurou no arquivo sshd_config, no nosso caso é 222.
 
 *Caso esteja utilizando Windows, baixe o [putty](https://www.putty.org/) e faça a conexão.*
 
-
+------------------------------
 Instalação do apache2
 
 Primeiro rode o comando abaixo:
