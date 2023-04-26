@@ -1,34 +1,39 @@
 
-Instalação do apache2
+# Instalação do apache2
+> O apache é um software de servidor para serviços web (Páginas Web, SaaS, aplicativos web, etc...).
 
 Primeiro rode o comando abaixo:
-- sudo apt install apache2 apache2-doc
-[foto]
+`sudo apt install apache2 apache2-doc`
+Esse comando instala o apache junto com sua documentação.
 
-Agora com o apache instalado, vamos configurá-lo para multiplos sites.
+Agora com o apache instalado, vamos configurá-lo para múltiplos sites.
+
 Primeiro crie um diretório com seu nome:
-- mkdir -p /var/www/seunome.com/public_html
+`mkdir -p /var/www/seunome.com/public_html`
 ![image](https://user-images.githubusercontent.com/37309421/229899048-dd316e4d-8f4b-4c7a-9872-de3500a83cea.png)
 
 crie um site secundário
-- mkdir -p /var/www/seunome2.com/public_html
+`mkdir -p /var/www/seunome2.com/public_html`
 
 agora defina as permissões da pasta:
-- chmod -R 755 /var/www
+`chmod -R 755 /var/www`
+este comando vai dar permissão para leitura, escrita e execução no diretório www.
+
 ![image](https://user-images.githubusercontent.com/37309421/229899506-2878ab4d-b5ff-4731-9a67-7ef0a029af73.png)
 
 vamos colocar alguma coisa nessas pastas criadas
-- nano /var/www/seunome.com/public_html/index.html
-não esqueça de salvar o arquivo.
+`nano /var/www/seunome.com/public_html/index.html`
+> ⚠️ não esqueça de salvar o arquivo.
 ![image](https://user-images.githubusercontent.com/37309421/229901022-8e23a315-bf67-431e-b31c-47e05e3412c1.png)
 você pode escrever qualquer coisa.
 
-- repita este processo para o segundo site.
+> ℹ️  repita este processo para o segundo site.
 
 Terminando essa parte, faça uma cópia dos arquivos de configuração padrão.
-- cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/seunome.com.conf
-- cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/seunome2.com.conf
-
+```
+cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/seunome.com.conf
+cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/seunome2.com.conf
+```
 ![image](https://user-images.githubusercontent.com/37309421/229909847-4f31ac6c-db15-4c32-bd16-17e78bf96e02.png)
 
 Vamos editar esses arquivos
