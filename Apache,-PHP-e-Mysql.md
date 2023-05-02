@@ -69,7 +69,7 @@ OBS: depois de cada comando para habilitar ou desabilitar rode `systemctl reload
 ![image](https://user-images.githubusercontent.com/37309421/229913475-3a6d4e7e-03dc-4951-925e-3e788999eb33.png)
 
 
-Você pode intalar o PHP e o MySql:
+## Instalando o PHP:
 
 use o comando:
 `sudo apt-get install php`
@@ -88,7 +88,7 @@ você pode criar um arquivo verifica.php
 phpinfo();
 ```
 
-instalando o mysql:
+## Instalando o MySql:
 ![image](https://user-images.githubusercontent.com/37309421/231592394-b1c5e2c7-ec9f-45c0-9c0a-86e33f5e1f5a.png)
 
 use o comando `mysql_secure_installation` para verificar a
