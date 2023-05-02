@@ -16,6 +16,7 @@ Depois de instalado modificar o arquivo /etc/bind/named.conf.local
 > **named.conf.local**: É um arquivo de configuração sobre as zonas de DNS do BIND9.
 
 deixe com essas configurações:
+```
 zone "seunome.com" {
 type master;
 file "/etc/bind/db.seunome.com";
@@ -25,6 +26,7 @@ zone "0.168.192.in-addr.arpa" {
 type master;
 file "/etc/bind/db.0.168.192.in-addr.arpa";
 };
+```
 
 ![image](https://user-images.githubusercontent.com/37309421/232323830-f86c7ca5-7849-4aa0-bac6-bb4ee51e68e9.png)
 
