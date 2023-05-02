@@ -36,11 +36,12 @@ cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/se
 ```
 ![image](https://user-images.githubusercontent.com/37309421/229909847-4f31ac6c-db15-4c32-bd16-17e78bf96e02.png)
 
-Vamos editar esses arquivos
-- nano /etc/apache2/sites-available/seunome.com.conf
+Vamos editar esses arquivos com o comando
+`nano /etc/apache2/sites-available/seunome.com.conf`
 Obs: Repita para o outro site
-coloque essas configurações:
 
+coloque essas configurações:
+```
 <VirtualHost *:80>
 ServerAdmin admin@example.com
 ServerName seunome.com
@@ -49,21 +50,21 @@ DocumentRoot /var/www/seunome.com/public_html
 ErrorLog ${APACHE_LOG_DIR}/error.log
 CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
-
+```
 ![image](https://user-images.githubusercontent.com/37309421/229911207-a8b7c78a-64d0-4e2b-89d1-2dadb091790e.png)
 
 Por fim, vamos ativar nosso arquivo de configurações:
 
 desabilite o arquivo padrão:
-- a2dissite 000-default.conf
+`a2dissite 000-default.conf`
 habilite os arquivos criados:
-- a2ensite seunome.com.conf
-- a2ensite seunome2.com.conf
+`a2ensite seunome.com.conf`
+`a2ensite seunome2.com.conf`
 
 Agora pra finalizar reinicie o apache:
-- systemctl restart apache2
+`systemctl restart apache2`
 
-OBS: depois de cada comando para habilitar ou desabilitar rode systemctl reload apache2
+OBS: depois de cada comando para habilitar ou desabilitar rode `systemctl reload apache2`
 
 ![image](https://user-images.githubusercontent.com/37309421/229913475-3a6d4e7e-03dc-4951-925e-3e788999eb33.png)
 
@@ -71,25 +72,28 @@ OBS: depois de cada comando para habilitar ou desabilitar rode systemctl reload 
 Você pode intalar o PHP e o MySql:
 
 use o comando:
-- sudo apt-get install php
+`sudo apt-get install php`
 
 ![image](https://user-images.githubusercontent.com/37309421/231581654-a821c1d6-2b7d-4dde-9c08-cc7a779a9094.png)
 
 Reinicie o serviço apache2:
-- /etc/init.d/apache2 restart
+`/etc/init.d/apache2 restart`
 
 Teste criando uma página com phpinfo.
 você pode criar um arquivo verifica.php
-- nano /var/www/seunome.com/public_html/verifica.php
+`nano /var/www/seunome.com/public_html/verifica.php`
+
+```
 <?php
 phpinfo();
+```
 
 instalando o mysql:
 ![image](https://user-images.githubusercontent.com/37309421/231592394-b1c5e2c7-ec9f-45c0-9c0a-86e33f5e1f5a.png)
 
-use o comando mysql_secure_installation para verificar a
+use o comando `mysql_secure_installation` para verificar a
 segurança da instalação (opcional).
 
 baixe o phpmyadmin para gerenciar o banco de dados que foi instalado.
-- # sudo apt install phpmyadmin
+`sudo apt install phpmyadmin`
 ![image](https://user-images.githubusercontent.com/37309421/231597884-864fbc96-94b1-4534-952e-f2f15a8dc22c.png)
