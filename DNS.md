@@ -10,39 +10,7 @@ Para instalar o DNS basta instalar o bind9:
 
 > *Você pode acessar o arquivo de log com o comando* `journalctl -u named.service`
 
-Depois de instalado modificar o arquivo /etc/bind/named.conf.local
-`nano /etc/bind/named.conf.local`
-
-> **named.conf.local**: É um arquivo de configuração sobre as zonas de DNS do BIND9.
-
-deixe com essas configurações:
-```
-zone "seunome.com" {
-type master;
-file "/etc/bind/db.seunome.com";
-};
-
-zone "0.168.192.in-addr.arpa" {
-type master;
-file "/etc/bind/db.0.168.192.in-addr.arpa";
-};
-```
-
-![image](https://user-images.githubusercontent.com/37309421/232323830-f86c7ca5-7849-4aa0-bac6-bb4ee51e68e9.png)
-
-Agora modifique esse arquivo /etc/bind/named.conf.options:
-`sudo nano /etc/bind/named.conf.options`
-
-> **named.conf.options**: É um arquivo de configurações gerais para o servidor BIND9.
-
-descomente esse trecho:
-forwarders {
-1.1.1.1;
-};
-
-![image](https://user-images.githubusercontent.com/37309421/231898898-f11e483d-17b3-4a75-9d04-f05f4aaee67f.png)
-
-Então copie o arquivo db.local para db.seunome.com
+Copie o arquivo db.local para db.seunome.com
 `sudo cp db.local db.seunome.com`
 
 Faça as seguintes modificações no arquivo.
@@ -59,8 +27,39 @@ agora salve e reinicie e verifique o status.
 
 ![image](https://user-images.githubusercontent.com/37309421/235776792-7546bc13-4550-4aa5-abfe-438531a6b080.png)
 
+Depois de instalado modificar o arquivo /etc/bind/named.conf.local e criar a zona DNS.
+`nano /etc/bind/named.conf.local`
+> **named.conf.local**: É um arquivo de configuração sobre as zonas de DNS do BIND9.
+deixe com essa configuração:
 
-vai abrir um arquivo vazio e então preencha com as informações a seguir
+```
+zone "seunome.com" {
+  type master;
+  file "/etc/bind/db.seunome.com";
+};
+```
+
+![image](https://user-images.githubusercontent.com/37309421/235780911-b7956c99-b42d-4eca-b5e0-0aead2188620.png)
+
+> Para adicionar a zona reversa, vamos primeiro copiar *db.127* com *db.seu_ip_reverso.in-addr.arpa*
+`cp db.127 db.0.0.10.in-addr.arpa`
+
+![image](https://user-images.githubusercontent.com/37309421/232323830-f86c7ca5-7849-4aa0-bac6-bb4ee51e68e9.png)
+
+Agora modifique esse arquivo /etc/bind/named.conf.options:
+`sudo nano /etc/bind/named.conf.options`
+
+> **named.conf.options**: É um arquivo de configurações gerais para o servidor BIND9.
+
+descomente esse trecho:
+forwarders {
+1.1.1.1;
+};
+
+![image](https://user-images.githubusercontent.com/37309421/231898898-f11e483d-17b3-4a75-9d04-f05f4aaee67f.png)
+
+
+
 
 ```
 $TTL 86400 ;
