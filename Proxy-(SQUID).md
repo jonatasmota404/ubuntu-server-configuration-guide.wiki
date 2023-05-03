@@ -76,5 +76,29 @@ Então vamos rodar o comando `iptables -t nat -A POSTROUTING -o enp0s3 -s 192.16
 
 > Agora reinicie o serviço e verifique o status com os comandos `/etc/init.d/squid restart` e `/etc/init.d/squid status`
 
+![image](https://user-images.githubusercontent.com/37309421/236035087-e2890fd7-aacd-4870-89f2-8f8cf7c5918d.png)
+
+
+## Testando
+
+Com tudo configurado, vamos testar.
+
+Configure o proxy no seu computador de acordo com o seu sitema operacional.
+![image](https://user-images.githubusercontent.com/37309421/236036212-f0976b72-4019-4714-885f-e5f96915f803.png)
+
+coloque o ip do servidor e a porta.
+![image](https://user-images.githubusercontent.com/37309421/236036662-82e494cc-ce31-4323-9a63-5f6a567da8aa.png)
+
+O site foi bloqueado corretamente.
+
+![image](https://user-images.githubusercontent.com/37309421/236036794-9e725f7d-d969-4a0d-b612-b3bafcec4f0d.png)
+
+> caso não funcione do jeito esperado verifique o log `tail -f /var/log/squid/access.log`
+> os arquivos de cache se encontram em `/var/spool/squid` você verá várias pastas, os arquivos salvos em cache vão estar espalhados entre essas pastas.
+
+
+
+
+
 
 
