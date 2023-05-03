@@ -59,9 +59,18 @@ subnet 192.168.2.0 netmask 255.255.255.0 {
   max-lease-time 7200;
 }
 ```
+
+![image](https://user-images.githubusercontent.com/37309421/236011058-28b8dec1-6e4f-46d5-9c38-71e848d7f22e.png)
+
 > essas configurações vão depender da sua rede, então verifique o servidor de DNS o nome do domínio e também verifique as informações com `ifconfig`.
 
+![image](https://user-images.githubusercontent.com/37309421/236011333-21622f03-1a3e-4369-b68f-28d7f5935e29.png)
+
+>Tabela com os resumo das configurações
+
 Agora reinicie o serviço e verifique o status com os comandos `/etc/init.d/isc-dhcp-server restart` e `/etc/init.d/isc-dhcp-server status`.
+
+> Caso dê algum erro olhe o log em journalctl -u isc-dhcp-server .
 
 
 
