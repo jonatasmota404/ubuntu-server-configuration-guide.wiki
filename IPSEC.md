@@ -14,6 +14,7 @@ Primeiramente vamos editar o arquivo `nano /etc/ipsec.conf`
 
 Continuando as configuarções:
 - descomente os parâmetros de configurações do setup. 
+
 ![image](https://user-images.githubusercontent.com/37309421/236043633-9282f9d8-c053-44b3-b077-d91165f734f8.png)
 
 - adicione as configurações de vpn.
