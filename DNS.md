@@ -23,7 +23,12 @@ www             IN      A       192.168.2.82
 
 ```
 mude o 192.168.2.82 para seu ip.
-> Salve e reinicie.
+
+Reinicie o serviço:
+`sudo /etc/init.d/named restart`
+
+Verifique o status:
+`sudo /etc/init.d/named status`
 
 ![image](https://user-images.githubusercontent.com/37309421/235905396-8d7a30de-9876-44ff-b65f-d4ceda48821c.png)
 
@@ -71,7 +76,12 @@ zone "2.168.192.in-addr.arpa" {
 ```
 
 ![image](https://user-images.githubusercontent.com/37309421/235904391-511fdbef-b6b5-49a2-b43e-60bb910a59a9.png)
-> Salve e reinicie.
+
+Reinicie o serviço:
+`sudo /etc/init.d/named restart`
+
+Verifique o status:
+`sudo /etc/init.d/named status`
 
 Agora modifique esse arquivo /etc/bind/named.conf.options:
 `sudo nano /etc/bind/named.conf.options`
