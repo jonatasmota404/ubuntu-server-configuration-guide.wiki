@@ -72,6 +72,9 @@ Agora reinicie o serviço e verifique o status com os comandos `/etc/init.d/isc-
 
 > Caso dê algum erro olhe o log em journalctl -u isc-dhcp-server .
 
+![image](https://user-images.githubusercontent.com/37309421/236013487-5ad5d42d-d999-42c2-b87e-5690028022a3.png)
+
+
 
 
 
