@@ -1,7 +1,7 @@
 # WEBMIN
 O webmin é um painel administrativo de servidor web open source.
 
-# Instalando
+## Instalando
 
 Para instalar primeiro devemos utilizar o comando abaixo.
 `curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh`,
