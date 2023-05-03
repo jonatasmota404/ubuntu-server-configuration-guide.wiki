@@ -23,7 +23,7 @@ www             IN      A       10.0.0.113
 
 ```
 mude o 10.0.0.113 para seu ip.
-agora salve e reinicie e verifique o status.
+> Salve e reinicie.
 
 ![image](https://user-images.githubusercontent.com/37309421/235776792-7546bc13-4550-4aa5-abfe-438531a6b080.png)
 
@@ -42,7 +42,7 @@ zone "seunome.com" {
 ![image](https://user-images.githubusercontent.com/37309421/235780911-b7956c99-b42d-4eca-b5e0-0aead2188620.png)
 
 > Para adicionar a zona reversa, vamos primeiro copiar *db.127* com *db.seu_ip_reverso.in-addr.arpa*
-`cp db.127 db.0.0.10.in-addr.arpa`
+`cp db.127 db.0.168.192.in-addr.arpa`
 
 ![image](https://user-images.githubusercontent.com/37309421/232323830-f86c7ca5-7849-4aa0-bac6-bb4ee51e68e9.png)
 
