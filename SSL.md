@@ -43,6 +43,18 @@ SSLCertificateKeyFile  /etc/apache2/ssl/jonatas.key
 
 > Salve o arquivo e reinicie o serviço `/etc/init.d/apache2 restart`.
 
+Caso não funcione verifique as seguintes configurações no apache.
+
+no arquivo `/etc/apache2/sites-enabled/seunome.com`
+
+![image](https://user-images.githubusercontent.com/37309421/236085778-a041703b-e84c-418c-a02d-79542bac5446.png)
+
+agora rode o comando `sudo a2ensite default-ssl.conf`
+
+> reinicie o serviço
+
+![image](https://user-images.githubusercontent.com/37309421/236085452-783f6f26-0ece-4659-a456-22fe3a05385d.png)
+
 Pronto, agora está funcionando.
 
 
