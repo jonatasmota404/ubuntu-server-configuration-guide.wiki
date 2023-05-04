@@ -30,6 +30,25 @@ Responda as perguntas sobre o servidor.
 Seu certificado fica em `/etc/apache2/ssl`.
 ![image](https://user-images.githubusercontent.com/37309421/236078204-a9800103-2eb3-4a4c-8b10-f68051eda59f.png)
 
+Com o certificado pronto vamos configurar o apache mais uma vez com o comando `nano /etc/apache2/sites-available/default-ssl.conf`.
+
+Substitua respectivamente o arquivo em **SSLCertificateFile** e **SSLCertificateKeyFile** pelo certificado e pela chave criados anteriormente.
+
+```
+SSLCertificateFile     /etc/apache2/ssl/jonatas.crt
+SSLCertificateKeyFile  /etc/apache2/ssl/jonatas.key
+```
+
+![image](https://user-images.githubusercontent.com/37309421/236079007-49b100fb-990a-47cf-a07b-d109df41247d.png)
+
+> Salve o arquivo e reinicie o serviço `/etc/init.d/apache2 restart`.
+
+
+
+
+
+
+
 
 
 
