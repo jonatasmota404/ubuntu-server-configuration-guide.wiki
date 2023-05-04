@@ -10,6 +10,7 @@ Agora com o apache instalado, vamos configurá-lo para múltiplos sites.
 
 Primeiro crie um diretório com seu nome:
 `mkdir -p /var/www/seunome.com/public_html`
+
 ![image](https://user-images.githubusercontent.com/37309421/229899048-dd316e4d-8f4b-4c7a-9872-de3500a83cea.png)
 
 crie um site secundário
@@ -25,7 +26,9 @@ vamos colocar alguma coisa nessas pastas criadas
 `nano /var/www/seunome.com/public_html/index.html`
 
 > ⚠️ não esqueça de salvar o arquivo.
+
 ![image](https://user-images.githubusercontent.com/37309421/229901022-8e23a315-bf67-431e-b31c-47e05e3412c1.png)
+
 você pode escrever qualquer coisa.
 
 > ℹ️  repita este processo para o segundo site.
@@ -52,6 +55,7 @@ ErrorLog ${APACHE_LOG_DIR}/error.log
 CustomLog ${APACHE_LOG_DIR}/access.log combined
 </VirtualHost>
 ```
+
 ![image](https://user-images.githubusercontent.com/37309421/229911207-a8b7c78a-64d0-4e2b-89d1-2dadb091790e.png)
 
 Por fim, vamos ativar nosso arquivo de configurações:
@@ -108,6 +112,7 @@ segurança da instalação (opcional).
 ## Instalando o phpmyadmin
 baixe o phpmyadmin para gerenciar o banco de dados que foi instalado.
 `sudo apt install phpmyadmin`
+
 ![image](https://user-images.githubusercontent.com/37309421/231597884-864fbc96-94b1-4534-952e-f2f15a8dc22c.png)
 
 com tudo instalado você verá essa tela de login.
