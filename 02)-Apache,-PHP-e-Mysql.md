@@ -1,5 +1,5 @@
 
-# Instalação do apache2
+## Instalação do apache2
 > O apache é um software de servidor para serviços web (Páginas Web, SaaS, aplicativos web, etc...).
 
 Primeiro rode o comando abaixo:
@@ -87,6 +87,7 @@ você pode criar um arquivo verifica.php
 <?php
 phpinfo();
 ```
+![image](https://user-images.githubusercontent.com/37309421/236097055-011049aa-e9ea-41e4-90e8-adfda1ec1c66.png)
 
 ## Instalando o MySql:
 ![image](https://user-images.githubusercontent.com/37309421/231592394-b1c5e2c7-ec9f-45c0-9c0a-86e33f5e1f5a.png)
@@ -94,7 +95,13 @@ phpinfo();
 use o comando `mysql_secure_installation` para verificar a
 segurança da instalação (opcional).
 
+## Instalando o phpmyadmin
 baixe o phpmyadmin para gerenciar o banco de dados que foi instalado.
 `sudo apt install phpmyadmin`
 ![image](https://user-images.githubusercontent.com/37309421/231597884-864fbc96-94b1-4534-952e-f2f15a8dc22c.png)
+
+com tudo instalado você verá essa tela de login.
+
+![image](https://user-images.githubusercontent.com/37309421/236097213-ec019331-61c8-40d7-b752-aed8841faafc.png)
+
 
