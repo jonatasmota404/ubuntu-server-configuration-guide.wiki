@@ -43,8 +43,7 @@ SSLCertificateKeyFile  /etc/apache2/ssl/jonatas.key
 
 > Salve o arquivo e reinicie o serviço `/etc/init.d/apache2 restart`.
 
-
-
+Pronto, agora está funcionando.
 
 
 
