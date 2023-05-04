@@ -68,6 +68,13 @@ OBS: depois de cada comando para habilitar ou desabilitar rode `systemctl reload
 
 ![image](https://user-images.githubusercontent.com/37309421/229913475-3a6d4e7e-03dc-4951-925e-3e788999eb33.png)
 
+#### Bonus UTF8
+Vá para a pasta com o comando `nano /etc/apache2/conf-available/charset.conf` e descomente **AddDefaultCharset UTF-8** para ativar o charset UTF-8.
+
+![image](https://user-images.githubusercontent.com/37309421/236341167-856ed9d6-b112-4904-9c4f-21c47a9ab72f.png)
+
+> salve o arquivo e reinicie o serviço
+> utilize o comando a2enconf para habilitar a configuração.
 
 ## Instalando o PHP:
 
