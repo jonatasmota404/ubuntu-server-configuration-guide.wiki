@@ -23,6 +23,7 @@ este comando vai dar permissão para leitura, escrita e execução no diretório
 
 vamos colocar alguma coisa nessas pastas criadas
 `nano /var/www/seunome.com/public_html/index.html`
+
 > ⚠️ não esqueça de salvar o arquivo.
 ![image](https://user-images.githubusercontent.com/37309421/229901022-8e23a315-bf67-431e-b31c-47e05e3412c1.png)
 você pode escrever qualquer coisa.
@@ -74,6 +75,7 @@ Vá para a pasta com o comando `nano /etc/apache2/conf-available/charset.conf` e
 ![image](https://user-images.githubusercontent.com/37309421/236341167-856ed9d6-b112-4904-9c4f-21c47a9ab72f.png)
 
 > salve o arquivo e reinicie o serviço
+
 > utilize o comando a2enconf para habilitar a configuração.
 
 ## Instalando o PHP:
