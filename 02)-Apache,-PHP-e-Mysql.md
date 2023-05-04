@@ -90,6 +90,7 @@ phpinfo();
 ![image](https://user-images.githubusercontent.com/37309421/236097055-011049aa-e9ea-41e4-90e8-adfda1ec1c66.png)
 
 ## Instalando o MySql:
+rode o comando `apt install mysql-server` no terminal
 ![image](https://user-images.githubusercontent.com/37309421/231592394-b1c5e2c7-ec9f-45c0-9c0a-86e33f5e1f5a.png)
 
 use o comando `mysql_secure_installation` para verificar a
