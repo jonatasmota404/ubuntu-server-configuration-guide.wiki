@@ -97,3 +97,4 @@ segurança da instalação (opcional).
 baixe o phpmyadmin para gerenciar o banco de dados que foi instalado.
 `sudo apt install phpmyadmin`
 ![image](https://user-images.githubusercontent.com/37309421/231597884-864fbc96-94b1-4534-952e-f2f15a8dc22c.png)
+
